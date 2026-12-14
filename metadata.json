@@ -1,0 +1,8 @@
+{
+  "name": "Lattice Analytics",
+  "description": "Interactive multi-view data visualization dashboard for exploring tabular, CSV, and JSON datasets across charts, matrices, and tables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
